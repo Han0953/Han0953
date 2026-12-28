@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="FKIP UMRI Redesign">
+  <!-- Sharp Editorial Frame -->
+  <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
+  <!-- Top Crimson Accent Tick -->
+  <rect x="0" y="0" width="40" height="2.5" fill="#C92632"/>
+
+  <!-- Header Meta Row -->
+  <text x="18" y="23" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#C92632">07</text>
+  <text x="36" y="23" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.6" fill="#827C72">WEB · 2026</text>
+
+  <!-- Right Status / Award Badge -->
+  <rect x="205" y="10" width="87" height="18" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+  <text x="248.5" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#58554F">HEADLESS BFF</text>
+
+  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <rect x="18" y="36" width="274" height="44" rx="1" fill="#E8E4DC" stroke="#DDD8CE" stroke-width="1"/>
+        <g stroke="#C8C2B7" stroke-width="1">
+          <line x1="68" y1="36" x2="68" y2="80"/>
+          <line x1="118" y1="36" x2="118" y2="80"/>
+          <line x1="168" y1="36" x2="168" y2="80"/>
+          <line x1="218" y1="36" x2="218" y2="80"/>
+          <line x1="18" y1="58" x2="292" y2="58"/>
+        </g>
+        <circle cx="168" cy="58" r="10" fill="none" stroke="#C92632" stroke-width="1.3"/>
+        <circle cx="168" cy="58" r="3" fill="#C92632"/>
+        <text x="282" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#58554F">BFF · GIS</text>
+
+  <!-- Project Title -->
+  <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#000000">FKIP UMRI Redesign<tspan fill="#C92632">.</tspan></text>
+  <!-- Top-Right Link Arrow -->
+  <path d="M284 96 L291 96 L291 103 M291 96 L283 104" fill="none" stroke="#C92632" stroke-width="1.5" stroke-linecap="square"/>
+
+  <!-- 2-Line Description -->
+  <text x="18" y="131" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#58554F">Modern headless frontend redesign</text>
+  <text x="18" y="148" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#58554F">for FKIP UMRI with MapLibre GL.</text>
+
+  <!-- Stack Footer Strip -->
+  <line x1="18" y1="171" x2="292" y2="171" stroke="#DDD8CE" stroke-width="1"/>
+  <rect x="18" y="187" width="4.5" height="4.5" fill="#C92632"/>
+  <text x="29" y="193" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" fill="#262522">Next.js 16 · TypeScript · Lenis · MapLibre</text>
+</svg>

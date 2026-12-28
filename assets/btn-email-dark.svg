@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 44" width="184" height="44" role="img" aria-label="EMAIL">
+  <rect x="0.5" y="0.5" width="183" height="43" rx="2" fill="#141417" stroke="#32302D" stroke-width="1"/>
+  <rect x="12" y="13" width="5" height="5" fill="#FF5562"/>
+  <text x="24" y="19" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#F3F0E9">EMAIL</text>
+  <text x="24" y="33" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#B4B0A8" opacity="1">Direct Mail</text>
+  <path d="M161 17 L169 17 L169 25 M169 17 L160 26" fill="none" stroke="#FF5562" stroke-width="1.6" stroke-linecap="square"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img" aria-label="Core Engineering Pillars: Electronics, Embedded &amp; IoT, Web &amp; Systems, Research">
+  <rect width="960" height="184" rx="2" fill="#0B0B0D" stroke="#32302D" stroke-width="1"/>
+  
+    <g transform="translate(0, 0)">
+      
+      <!-- Subtle Architectural Watermark Letter -->
+      <text x="218" y="66" text-anchor="end" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="700" fill="#141417" stroke="#21201E" stroke-width="1">E</text>
+      <!-- Top Index + Sub -->
+      <text x="18" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF5562">01</text>
+      <text x="40" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#77736C">HARDWARE &amp; LAB</text>
+      <!-- Pillar Title -->
+      <text x="18" y="54" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#F3F0E9">Electronics<tspan fill="#FF5562">.</tspan></text>
+      <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
+      <!-- Bullet Items -->
+      
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Circuit Design &amp; Wiring</text>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Sensor Integration</text>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Electrical Measurement</text>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Lab Practice &amp; Debug</text>
+    </g>
+    <g transform="translate(240, 0)">
+      <line x1="0" y1="0" x2="0" y2="184" stroke="#32302D" stroke-width="1"/>
+      <!-- Subtle Architectural Watermark Letter -->
+      <text x="218" y="66" text-anchor="end" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="700" fill="#141417" stroke="#21201E" stroke-width="1">I</text>
+      <!-- Top Index + Sub -->
+      <text x="18" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF5562">02</text>
+      <text x="40" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#77736C">CONNECTED DEVICES</text>
+      <!-- Pillar Title -->
+      <text x="18" y="54" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#F3F0E9">Embedded &amp; IoT<tspan fill="#FF5562">.</tspan></text>
+      <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
+      <!-- Bullet Items -->
+      
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">ESP32 · ESP8266 · STM32</text>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Arduino Uno &amp; Nano</text>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">MQTT · Blynk Cloud API</text>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Automation &amp; Telemetry</text>
+    </g>
+    <g transform="translate(480, 0)">
+      <line x1="0" y1="0" x2="0" y2="184" stroke="#32302D" stroke-width="1"/>
+      <!-- Subtle Architectural Watermark Letter -->
+      <text x="218" y="66" text-anchor="end" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="700" fill="#141417" stroke="#21201E" stroke-width="1">W</text>
+      <!-- Top Index + Sub -->
+      <text x="18" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF5562">03</text>
+      <text x="40" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#77736C">FULL-STACK BUILD</text>
+      <!-- Pillar Title -->
+      <text x="18" y="54" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#F3F0E9">Web &amp; Systems<tspan fill="#FF5562">.</tspan></text>
+      <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
+      <!-- Bullet Items -->
+      
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">TypeScript · React · Next</text>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Laravel 12 · PHP · MySQL</text>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Supabase · REST APIs</text>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Tailwind CSS · GSAP</text>
+    </g>
+    <g transform="translate(720, 0)">
+      <line x1="0" y1="0" x2="0" y2="184" stroke="#32302D" stroke-width="1"/>
+      <!-- Subtle Architectural Watermark Letter -->
+      <text x="218" y="66" text-anchor="end" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="64" font-weight="700" fill="#141417" stroke="#21201E" stroke-width="1">R</text>
+      <!-- Top Index + Sub -->
+      <text x="18" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FF5562">04</text>
+      <text x="40" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#77736C">PROTOTYPING &amp; LAB</text>
+      <!-- Pillar Title -->
+      <text x="18" y="54" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#F3F0E9">Research<tspan fill="#FF5562">.</tspan></text>
+      <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
+      <!-- Bullet Items -->
+      
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Technical Prototyping</text>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">System Experimentation</text>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">IoT Telehealth &amp; Control</text>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">PKM &amp; Documentation</text>
+    </g>
+</svg>

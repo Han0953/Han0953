@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-label="GitHub Telemetry Stats and 12-Month Commit Cadence">
+  <defs>
+    <linearGradient id="cadence-fill-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C92632" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C92632" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="229" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
+  <!-- Vertical Split Divider -->
+  <line x1="444" y1="0" x2="444" y2="230" stroke="#C8C2B7" stroke-width="1"/>
+
+  <!-- LEFT HALF: KPI GRID + LANGUAGES -->
+  <text x="24" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#000000">ENGINEERING METRICS</text>
+  <text x="420" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#58554F">LIVE TELEMETRY</text>
+
+  <!-- 2×2 KPI Tiles -->
+  
+  <g transform="translate(24, 42)">
+    <rect x="0" y="0" width="192" height="48" rx="2" fill="#E8E4DC" stroke="#C92632" stroke-width="1"/>
+    <text x="12" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#827C72">CONTRIBUTIONS (1Y)</text>
+    <text x="12" y="38" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21" font-weight="700" fill="#C92632">1,184</text>
+  </g>
+  <g transform="translate(226, 42)">
+    <rect x="0" y="0" width="192" height="48" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+    <text x="12" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#827C72">CURRENT STREAK</text>
+    <text x="12" y="38" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">26d</text>
+  </g>
+  <g transform="translate(24, 98)">
+    <rect x="0" y="0" width="192" height="48" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+    <text x="12" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#827C72">LONGEST STREAK</text>
+    <text x="12" y="38" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">26d</text>
+  </g>
+  <g transform="translate(226, 98)">
+    <rect x="0" y="0" width="192" height="48" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+    <text x="12" y="16" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#827C72">PUBLIC REPOS</text>
+    <text x="12" y="38" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000">21</text>
+  </g>
+
+  <!-- Top Languages Bar -->
+  <g transform="translate(24, 164)">
+    <text x="0" y="0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#827C72">PRIMARY LANGUAGES (PUBLIC REPOS)</text>
+    <g transform="translate(0, 10)">
+      <rect x="0.0" y="0" width="250.5" height="8" rx="1" fill="#C92632"/><rect x="252.0" y="0" width="54.5" height="8" rx="1" fill="#1A1A1A"/><rect x="308.0" y="0" width="26.5" height="8" rx="1" fill="#58554F"/><rect x="336.0" y="0" width="26.5" height="8" rx="1" fill="#8C3B42"/><rect x="364.0" y="0" width="26.5" height="8" rx="1" fill="#9A9388"/>
+    </g>
+    <g transform="translate(0, 35)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">
+      <rect x="0.0" y="-7" width="6" height="6" fill="#C92632"/><text x="10.0" y="-1" fill="#262522">C++ <tspan fill="#58554F">64%</tspan></text>
+      <rect x="65.3" y="-7" width="6" height="6" fill="#1A1A1A"/><text x="75.3" y="-1" fill="#262522">TypeScript <tspan fill="#58554F">14%</tspan></text>
+      <rect x="171.9" y="-7" width="6" height="6" fill="#58554F"/><text x="181.9" y="-1" fill="#262522">Dart <tspan fill="#58554F">7%</tspan></text>
+      <rect x="237.2" y="-7" width="6" height="6" fill="#8C3B42"/><text x="247.2" y="-1" fill="#262522">Rust <tspan fill="#58554F">7%</tspan></text>
+    </g>
+  </g>
+
+  <!-- RIGHT HALF: 12-MONTH COMMIT CADENCE CHART -->
+  <text x="468" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#000000">12-MONTH COMMIT CADENCE</text>
+  <text x="934" y="28" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#C92632">PEAK 618 (DEC)</text>
+
+  <!-- Chart Stage -->
+  <rect x="468" y="42" width="466" height="162" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+  <!-- Calibrated Horizontal Gridlines -->
+  <g stroke="#DDD8CE" stroke-width="1">
+    <line x1="468" y1="74" x2="934" y2="74" stroke-dasharray="3 4"/>
+    <line x1="468" y1="126" x2="934" y2="126" stroke-dasharray="3 4"/>
+    <line x1="468" y1="178" x2="934" y2="178" stroke="#C8C2B7"/>
+  </g>
+  <!-- Area & Redline Trace -->
+  <path d="M480.0 178.0 L520.5 178.0 L561.1 176.0 L601.6 175.5 L642.2 175.1 L682.7 178.0 L723.3 175.6 L763.8 157.6 L804.4 148.2 L844.9 153.4 L885.5 167.2 L926.0 74.0 L926.0 178.0 L480.0 178.0 Z" fill="url(#cadence-fill-light)"/>
+  <path d="M480.0 178.0 L520.5 178.0 L561.1 176.0 L601.6 175.5 L642.2 175.1 L682.7 178.0 L723.3 175.6 L763.8 157.6 L804.4 148.2 L844.9 153.4 L885.5 167.2 L926.0 74.0" fill="none" stroke="#C92632" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Data Nodes + Month Labels -->
+  
+    <circle cx="480.0" cy="178.0" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="480.0" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">JAN</text>
+    <circle cx="520.5" cy="178.0" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="520.5" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">FEB</text>
+    <circle cx="561.1" cy="176.0" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="561.1" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">MAR</text>
+    <circle cx="601.6" cy="175.5" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="601.6" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">APR</text>
+    <circle cx="642.2" cy="175.1" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="642.2" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">MAY</text>
+    <circle cx="682.7" cy="178.0" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="682.7" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">JUN</text>
+    <circle cx="723.3" cy="175.6" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="723.3" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">JUL</text>
+    <circle cx="763.8" cy="157.6" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="763.8" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">AUG</text>
+    <circle cx="804.4" cy="148.2" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="804.4" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">SEP</text>
+    <circle cx="844.9" cy="153.4" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="844.9" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">OCT</text>
+    <circle cx="885.5" cy="167.2" r="2.6" fill="#F3F0E9" stroke="#C92632" stroke-width="1.6"/>
+    <text x="885.5" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#827C72" font-weight="400">NOV</text>
+    <circle cx="926.0" cy="74.0" r="4" fill="#C92632" stroke="#C92632" stroke-width="1.6"/>
+    <text x="926.0" y="196" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#000000" font-weight="700">DEC</text>
+  <path d="M473 50 L479 50 M476 47 L476 53" stroke="#C92632" stroke-width="1.25" stroke-linecap="square"/>
+  <path d="M923 50 L929 50 M926 47 L926 53" stroke="#C92632" stroke-width="1.25" stroke-linecap="square"/>
+</svg>

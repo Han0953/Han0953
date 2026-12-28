@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 70" width="960" height="70" role="img" aria-label="Latest GitHub Signal: esp32-line-follower">
+  <defs>
+    <style>
+      .sig-pulse { animation: sig-op 2.2s ease-in-out infinite; }
+      @keyframes sig-op { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @media (prefers-reduced-motion: reduce) { .sig-pulse { animation: none !important; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="69" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
+  <rect x="0" y="0" width="3.5" height="70" fill="#C92632"/>
+
+  <!-- Left Status Module -->
+  <rect x="3.5" y="1" width="166" height="68" fill="#E8E4DC"/>
+  <line x1="170" y1="0" x2="170" y2="70" stroke="#C8C2B7" stroke-width="1"/>
+  <circle cx="22" cy="26" r="3.8" fill="#C92632" class="sig-pulse"/>
+  <text x="34" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#000000">LATEST SIGNAL</text>
+  <text x="22" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#58554F">SYNCED · DEC 28 UTC</text>
+
+  <!-- Commit Details -->
+  <text x="190" y="29" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#C92632">esp32-line-follower</text>
+  <text x="327.2" y="29" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#827C72">[main]</text>
+  <text x="190" y="50" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#262522">docs: rombak README utama bertema tactile industrial deng…</text>
+
+  <!-- Right Timestamp Badge -->
+  <rect x="852" y="21" width="88" height="28" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
+  <text x="896" y="39" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#000000">10d ago</text>
+</svg>

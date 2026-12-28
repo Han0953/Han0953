@@ -1,127 +1,168 @@
-<!-- ======================================================== -->
-<!--                     TERMINAL HEADER                      -->
-<!-- ======================================================== -->
-
 <div align="center">
-  <!-- Custom Terminal SVG -->
+
+<a href="https://mhdrhn.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./dark.svg">
-    <img alt="Terminal Banner" src="./dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-dark.svg" alt="Muhammad Rehan — Creative Engineering, IoT & Full-Stack Web" width="100%" />
   </picture>
+</a>
 
-  <br><br>
+<br/><br/>
 
-  <!-- STATS GRID -->
-  <img width="100%" src="https://streak-stats.demolab.com/?user=Han0953&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
-  
-  <br/>
-  
-  <img width="49%" src="https://github-readme-stats-rouge-beta-59.vercel.app/api?username=Han0953&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="stats" />
-  <img width="49%" src="https://github-readme-stats-rouge-beta-59.vercel.app/api/top-langs/?username=Han0953&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="top langs" />
+<a href="https://mhdrhn.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg" /><img src="assets/btn-portfolio-dark.svg" alt="Portfolio mhdrhn.vercel.app" width="18.8%" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projects-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-projects-light.svg" /><img src="assets/btn-projects-dark.svg" alt="Projects Archive" width="18.8%" /></picture></a>&nbsp;<a href="https://www.instagram.com/xhzystray/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-instagram-light.svg" /><img src="assets/btn-instagram-dark.svg" alt="Instagram @xhzystray" width="18.8%" /></picture></a>&nbsp;<a href="mailto:muhammadrehan302005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" /><img src="assets/btn-email-dark.svg" alt="Email Muhammad Rehan" width="18.8%" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-contact-light.svg" /><img src="assets/btn-contact-dark.svg" alt="Contact Page" width="18.8%" /></picture></a>
 
-  <br><br>
+<br/><br/>
 
-  <!-- ======================================================== -->
-  <!--                   TYPING TEXT ANIMATION                  -->
-  <!-- ======================================================== -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=950&lines=Electronics+Engineering+Vocational+Education;Internet+of+Things+Developer;Embedded+Systems+Engineer;Industrial+Automation+Enthusiast;Edge+AI+and+TinyML+Explorer;Smart+Farming+and+Robotics+Builder;ESP32+and+Arduino+Tinkerer;Bridging+Hardware+and+Software;Always+Learning+Something+New"/>
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-01-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-01-light.svg" />
+  <img src="assets/divider-01-dark.svg" width="100%" alt="" />
+</picture>
 
-  <br><br>
-
-  <!-- ======================================================== -->
-  <!--                 SYSTEM STATUS & BADGES                   -->
-  <!-- ======================================================== -->
-  
-  <!-- System Visits / Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=Han0953&label=SYSTEM_VISITS&color=22D3EE&style=for-the-badge" alt="Profile Views" />
-  &nbsp;
-  <!-- C/C++ Badge -->
-  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-0A101F?style=for-the-badge&logo=c%2B%2B&logoColor=A78BFA&labelColor=0A101F&color=1E293B" alt="C/C++" />
-  &nbsp;
-  <!-- Arduino Badge -->
-  <img src="https://img.shields.io/badge/Arduino-0A101F?style=for-the-badge&logo=arduino&logoColor=10B981&labelColor=0A101F&color=1E293B" alt="Arduino" />
-  &nbsp;
-  <!-- ESP32 Badge -->
-  <img src="https://img.shields.io/badge/ESP32-0A101F?style=for-the-badge&logo=espressif&logoColor=E7352C&labelColor=0A101F&color=1E293B" alt="ESP32" />
-  <!-- Fake System Status Badge for Aesthetic -->
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-10B981?style=for-the-badge&labelColor=0A101F&color=10B981" alt="Status" />
 </div>
 
-<!-- Animated Glowing Cyber Line Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider">
-</p>
+I'm **Muhammad Rehan** (`mhdrhn.`), an undergraduate student in **Vocational Education in Electronic Engineering (PVTE)** at **Universitas Muhammadiyah Riau** (`GPA 3.85 / 4.00`), based in **Pekanbaru, Indonesia**. I focus on **Creative Engineering** — bridging physical electronics, connected **IoT & embedded systems** (`ESP32`, `Arduino`, `STM32`, `MQTT`, `Blynk`), and modern **full-stack web applications** (`TypeScript`, `React`, `Next.js`, `Laravel`, `Tailwind CSS`).
 
-<!-- ======================================================== -->
-<!--                        ABOUT ME                          -->
-<!-- ======================================================== -->
+I learn best by building things end-to-end: observing a real problem (**Sense**), working through the circuit logic and software architecture (**Compute**), and turning ideas into tangible prototypes and shipped interfaces (**Build**). Whether working independently or collaborating in multidisciplinary teams across applied research, competitions, and community technology programs, my goal is to craft systems that feel clear, reliable, and genuinely useful in the real world. Explore the full project archive, experiments, and background at **[mhdrhn.vercel.app](https://mhdrhn.vercel.app/)**.
+
+<details>
+<summary><b>Recognition, Research &amp; Community Service</b> &nbsp;·&nbsp; click to expand</summary>
+<br/>
+
+**Competition Awards**
+
+| Year | Outcome | Event | Project / Team |
+| :-- | :-- | :-- | :-- |
+| **2026** | **1st Place &amp; Most Favorite** | BPDC · SiCheCo UNSRI | [AURA POD](https://mhdrhn.vercel.app/projects/aura-pod) · Team ALGA NOVA |
+| **2026** | **3rd Place · Web Development** | FESTRA UNRI | [Vircuit](https://mhdrhn.vercel.app/projects/vircuit) · Team Trio Hengker Enjoyer |
+| **2025** | **3rd Place &amp; Top 10 Essay Finalist** | Economic &amp; Social Festival · UIN SUSKA Riau | Individual / Essay &amp; Innovation |
+
+**Applied Research &amp; Community Service (PKM)**
+
+| Year | Type | Scope &amp; Role |
+| :-- | :-- | :-- |
+| **2026** | **Research** | ESP32 adaptive temperature &amp; humidity MQTT egg incubator (*IoT Engineer &amp; Mobile Developer*) |
+| **2026** | **Research** | IoT-based heart rate &amp; SpO2 monitoring system for telehealth (*IoT Engineer &amp; Mobile Developer*) |
+| **2025** | **PKM** | IoT-based dryer technology for UMKM Rengginang in Desa Bukit Payung (*IoT Engineer*) |
+| **2024** | **PKM** | Digital transformation &amp; web portal training for [LAZISMU Kuantan Singingi](https://lazismukuansing.org/) (*Full-Stack Web Developer*) |
+
+</details>
+
+<br/>
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-02-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-02-light.svg" />
+  <img src="assets/divider-02-dark.svg" width="100%" alt="" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-1-light.svg" />
+  <img src="assets/marquee-1-dark.svg" width="100%" alt="Web & Code: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Laravel, PHP, Python, C++, MySQL, Supabase, GSAP" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-2-light.svg" />
+  <img src="assets/marquee-2-dark.svg" width="100%" alt="Embedded, IoT & Tools: ESP32, ESP8266, Arduino, STM32, MQTT, Blynk, VS Code, Git, Arduino IDE, Wokwi, Android Studio, Canva" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pillars-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/pillars-light.svg" />
+  <img src="assets/pillars-dark.svg" width="100%" alt="Engineering Focus: Electronics, Embedded & IoT, Web & Systems, Research" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-03-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-03-light.svg" />
+  <img src="assets/divider-03-dark.svg" width="100%" alt="" />
+</picture>
+
+<br/><br/>
+
+<!-- ROW 1: Flagship Web & IoT -->
+<a href="https://mhdrhn.vercel.app/projects/vircuit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-01-light.svg" /><img src="assets/project-01-dark.svg" width="32.2%" alt="Vircuit — Virtual Electronics Lab" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/aura-pod"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-02-light.svg" /><img src="assets/project-02-dark.svg" width="32.2%" alt="AURA POD — IoT Photobioreactor" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/website-pvte-himpteka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-03-light.svg" /><img src="assets/project-03-dark.svg" width="32.2%" alt="PVTE + HIMPTEKA Portal" /></picture></a>
+
+<!-- ROW 2: Research IoT & Editorial Web -->
+<a href="https://mhdrhn.vercel.app/projects/iot-egg-incubator-research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-04-light.svg" /><img src="assets/project-04-dark.svg" width="32.2%" alt="MQTT Egg Incubator Research" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/kala-roastery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-05-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-05-light.svg" /><img src="assets/project-05-dark.svg" width="32.2%" alt="KALA ROASTERY Web Platform" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/nusa-maison"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-06-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-06-light.svg" /><img src="assets/project-06-dark.svg" width="32.2%" alt="NUSA MAISON Storefront & CMS" /></picture></a>
+
+<!-- ROW 3: Institutional Web & Connected IoT -->
+<a href="https://mhdrhn.vercel.app/projects/redesign-portal-web-fkip-umri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-07-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-07-light.svg" /><img src="assets/project-07-dark.svg" width="32.2%" alt="FKIP UMRI Portal Redesign" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/air-quality-monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-08-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-08-light.svg" /><img src="assets/project-08-dark.svg" width="32.2%" alt="Air Quality Monitoring System" /></picture></a>&nbsp;<a href="https://mhdrhn.vercel.app/projects/smart-home-iot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-09-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/project-09-light.svg" /><img src="assets/project-09-dark.svg" width="32.2%" alt="Smart Home IoT" /></picture></a>
+
+<br/><br/>
+
+**[Browse all 26 Web, IoT &amp; Electronics projects at mhdrhn.vercel.app/projects &rarr;](https://mhdrhn.vercel.app/projects)**
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-04-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-04-light.svg" />
+  <img src="assets/divider-04-dark.svg" width="100%" alt="" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
+  <img src="assets/activity-dark.svg" width="100%" alt="Latest GitHub Signal" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/heatmap-light.svg" />
+  <img src="assets/heatmap-dark.svg" width="100%" alt="365-Day Redline GitHub Contribution Heatmap" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+  <img src="assets/stats-dark.svg" width="100%" alt="GitHub Engineering Telemetry & 12-Month Commit Cadence" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-05-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-05-light.svg" />
+  <img src="assets/divider-05-dark.svg" width="100%" alt="" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake-dark.svg" width="100%" alt="Redline Contribution Snake Animation" />
+</picture>
+
+<br/><br/>
+
+<a href="https://mhdrhn.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./about.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="./about.svg?v=1">
-    <img alt="About Me" src="./about.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-dark.svg" width="100%" alt="mhdrhn. — Sense, Compute, Build" />
   </picture>
-</div>
+</a>
 
-<br>
+<br/><br/>
 
-<!-- ======================================================== -->
-<!--                   HARDWARE EXPERIENCE                    -->
-<!-- ======================================================== -->
+Have an IoT prototype, web platform, or research idea to discuss? **[muhammadrehan302005@gmail.com](mailto:muhammadrehan302005@gmail.com)** &nbsp;·&nbsp; **[mhdrhn.vercel.app/contact](https://mhdrhn.vercel.app/contact)**
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./hardware.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./hardware.svg">
-    <img alt="Hardware Grid" src="./hardware.svg" width="100%">
-  </picture>
-</div>
-
-<!-- Animated Glowing Cyber Line Divider -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider">
-</p>
-
-<!-- ======================================================== -->
-<!--                      SNAKE ANIMATION                     -->
-<!-- ======================================================== -->
-
-<div align="center">
-  <!-- Note: Path ini tetep pake URL absolute karena beda branch (branch 'output') -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Han0953/Han0953/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
-<br>
-
-<!-- ======================================================== -->
-<!--                      CONNECT WITH ME                     -->
-<!-- ======================================================== -->
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-ID/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/YOUR-HANDLE/">
-    <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=22D3EE&labelColor=0A101F" alt="Instagram" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:YOU@EMAIL.COM">
-    <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <h3 align="center">💡 <i>"Building intelligent systems that connect the physical and digital worlds."</i></h3>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A101F,30:22D3EE,70:A78BFA,100:0A101F&height=140&section=footer" width="100%" alt="Footer Wave"/>
 </div>
