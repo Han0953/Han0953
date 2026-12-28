@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204" width="960" height="204" role="img" aria-label="GitHub 365-Day Redline Contribution Heatmap">
+  <defs>
+    <style>
+      .hm-peak { animation: hmp 3.2s ease-in-out infinite; }
+      .hm-dot { animation: hmd 2.4s ease-in-out infinite; }
+      @keyframes hmp { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+      @keyframes hmd { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .hm-peak, .hm-dot { animation: none !important; } }
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="959" height="203" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
   
     <path d="M8 18 L8 8 L18 8" fill="none" stroke="#C92632" stroke-width="1.4"/>
@@ -7,8 +16,8 @@
 
   <!-- Header Row -->
   <text x="26" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#000000">CONTRIBUTION CADENCE · 365 DAYS</text>
-  <rect x="264" y="21" width="5" height="5" fill="#C92632"/>
-  <text x="276" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C92632">1,185 CONTRIBUTIONS</text>
+  <rect x="264" y="21" width="5" height="5" fill="#C92632" class="hm-dot"/>
+  <text x="276" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C92632">1,184 CONTRIBUTIONS</text>
   <text x="934" y="30" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#58554F">PEAK: 92 ON 2026-12-26</text>
   <line x1="26" y1="41" x2="934" y2="41" stroke="#DDD8CE" stroke-width="1"/>
 
@@ -256,7 +265,7 @@
     <rect x="551.0" y="165.0" width="13.5" height="13.5" rx="1.5" fill="#E3DED4"><title>2026-08-01: 0 contributions</title></rect>
     <rect x="567.5" y="66.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-08-02: 28 contributions</title></rect>
     <rect x="567.5" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-08-03: 15 contributions</title></rect>
-    <rect x="567.5" y="99.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-08-04: 20 contributions</title></rect>
+    <rect x="567.5" y="99.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-08-04: 20 contributions</title></rect>
     <rect x="567.5" y="115.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-08-05: 11 contributions</title></rect>
     <rect x="567.5" y="132.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-08-06: 14 contributions</title></rect>
     <rect x="567.5" y="148.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-08-07: 7 contributions</title></rect>
@@ -389,20 +398,20 @@
     <rect x="864.5" y="165.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-12: 8 contributions</title></rect>
     <rect x="881.0" y="66.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-13: 29 contributions</title></rect>
     <rect x="881.0" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#D6424E"><title>2026-12-14: 65 contributions</title></rect>
-    <rect x="881.0" y="99.0" width="13.5" height="13.5" rx="1.5" fill="#C92632"><title>2026-12-15: 79 contributions</title></rect>
+    <rect x="881.0" y="99.0" width="13.5" height="13.5" rx="1.5" fill="#C92632" class="hm-peak" style="animation-delay:1.40s"><title>2026-12-15: 79 contributions</title></rect>
     <rect x="881.0" y="115.5" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-16: 30 contributions</title></rect>
     <rect x="881.0" y="132.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-17: 10 contributions</title></rect>
-    <rect x="881.0" y="148.5" width="13.5" height="13.5" rx="1.5" fill="#C92632"><title>2026-12-18: 70 contributions</title></rect>
+    <rect x="881.0" y="148.5" width="13.5" height="13.5" rx="1.5" fill="#C92632" class="hm-peak" style="animation-delay:2.45s"><title>2026-12-18: 70 contributions</title></rect>
     <rect x="881.0" y="165.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-19: 3 contributions</title></rect>
     <rect x="897.5" y="66.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-20: 31 contributions</title></rect>
-    <rect x="897.5" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-21: 19 contributions</title></rect>
+    <rect x="897.5" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-21: 19 contributions</title></rect>
     <rect x="897.5" y="99.0" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-22: 12 contributions</title></rect>
     <rect x="897.5" y="115.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-23: 18 contributions</title></rect>
     <rect x="897.5" y="132.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-24: 28 contributions</title></rect>
-    <rect x="897.5" y="148.5" width="13.5" height="13.5" rx="1.5" fill="#D6424E"><title>2026-12-25: 44 contributions</title></rect>
-    <rect x="897.5" y="165.0" width="13.5" height="13.5" rx="1.5" fill="#C92632"><title>2026-12-26: 92 contributions</title></rect>
+    <rect x="897.5" y="148.5" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-25: 44 contributions</title></rect>
+    <rect x="897.5" y="165.0" width="13.5" height="13.5" rx="1.5" fill="#C92632" class="hm-peak" style="animation-delay:0.35s"><title>2026-12-26: 92 contributions</title></rect>
     <rect x="914.0" y="66.0" width="13.5" height="13.5" rx="1.5" fill="#E27D86"><title>2026-12-27: 36 contributions</title></rect>
-    <rect x="914.0" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#F0BDC1"><title>2026-12-28: 1 contributions</title></rect>
+    <rect x="914.0" y="82.5" width="13.5" height="13.5" rx="1.5" fill="#E3DED4"><title>2026-12-28: 0 contributions</title></rect>
   </g>
 
   <!-- Bottom Legend -->

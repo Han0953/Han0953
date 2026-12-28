@@ -350,8 +350,10 @@ function renderActivity(activity, updatedLabel, t) {
   <defs>
     <style>
       .sig-pulse { animation: sig-op 2.2s ease-in-out infinite; }
-      @keyframes sig-op { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @media (prefers-reduced-motion: reduce) { .sig-pulse { animation: none !important; } }
+      .sig-ring { transform-box: fill-box; transform-origin: center; animation: sig-exp 2.2s ease-out infinite; }
+      @keyframes sig-op { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+      @keyframes sig-exp { 0% { transform: scale(1); opacity: 0.78; } 100% { transform: scale(2.8); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .sig-pulse, .sig-ring { animation: none !important; } }
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="959" height="69" rx="2" fill="${t.bg}" stroke="${t.rule}" stroke-width="1"/>
@@ -360,6 +362,7 @@ function renderActivity(activity, updatedLabel, t) {
   <!-- Left Status Module -->
   <rect x="3.5" y="1" width="166" height="68" fill="${t.surface}"/>
   <line x1="170" y1="0" x2="170" y2="70" stroke="${t.rule}" stroke-width="1"/>
+  <circle cx="22" cy="26" r="3.8" fill="none" stroke="${t.accent}" stroke-width="1.2" class="sig-ring"/>
   <circle cx="22" cy="26" r="3.8" fill="${t.accent}" class="sig-pulse"/>
   <text x="34" y="30" font-family="${FONTS.mono}" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="${t.ink}">LATEST SIGNAL</text>
   <text x="22" y="49" font-family="${FONTS.mono}" font-size="9.5" fill="${t.muted}">SYNCED · ${esc(updatedLabel)}</text>
@@ -410,8 +413,12 @@ function renderHeatmap(data, streaks, t) {
       const cy = originY + day.weekday * step;
       const lvl = Math.max(0, Math.min(4, day.level ?? 0));
       const fill = t.heat[lvl];
+      const peakAttr =
+        lvl === 4
+          ? ` class="hm-peak" style="animation-delay:${(((col + day.weekday) % 8) * 0.35).toFixed(2)}s"`
+          : "";
       cellsSvg.push(
-        `<rect x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" width="${cell}" height="${cell}" rx="1.5" fill="${fill}"><title>${esc(day.date)}: ${day.count} contributions</title></rect>`
+        `<rect x="${cx.toFixed(1)}" y="${cy.toFixed(1)}" width="${cell}" height="${cell}" rx="1.5" fill="${fill}"${peakAttr}><title>${esc(day.date)}: ${day.count} contributions</title></rect>`
       );
     });
   });
@@ -427,12 +434,21 @@ function renderHeatmap(data, streaks, t) {
     : "365-DAY LOG";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 204" width="960" height="204" role="img" aria-label="GitHub 365-Day Redline Contribution Heatmap">
+  <defs>
+    <style>
+      .hm-peak { animation: hmp 3.2s ease-in-out infinite; }
+      .hm-dot { animation: hmd 2.4s ease-in-out infinite; }
+      @keyframes hmp { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+      @keyframes hmd { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .hm-peak, .hm-dot { animation: none !important; } }
+    </style>
+  </defs>
   <rect x="0.5" y="0.5" width="959" height="203" rx="2" fill="${t.bg}" stroke="${t.rule}" stroke-width="1"/>
   ${cornerBrackets(8, 8, 944, 188, 10, t.accent, 1.4)}
 
   <!-- Header Row -->
   <text x="26" y="30" font-family="${FONTS.mono}" font-size="11" font-weight="700" letter-spacing="1.2" fill="${t.ink}">CONTRIBUTION CADENCE · 365 DAYS</text>
-  <rect x="264" y="21" width="5" height="5" fill="${t.accent}"/>
+  <rect x="264" y="21" width="5" height="5" fill="${t.accent}" class="hm-dot"/>
   <text x="276" y="30" font-family="${FONTS.mono}" font-size="10.5" font-weight="600" fill="${t.accent}">${data.totalContributions.toLocaleString("en-US")} CONTRIBUTIONS</text>
   <text x="934" y="30" text-anchor="end" font-family="${FONTS.mono}" font-size="9.5" letter-spacing="0.8" fill="${t.muted}">${esc(peakText)}</text>
   <line x1="26" y1="41" x2="934" y2="41" stroke="${t.ruleSoft}" stroke-width="1"/>
@@ -533,6 +549,13 @@ function renderStats(data, streaks, monthly, t) {
       <stop offset="0%" stop-color="${t.accent}" stop-opacity="${t.mode === "dark" ? "0.34" : "0.22"}"/>
       <stop offset="100%" stop-color="${t.accent}" stop-opacity="0.02"/>
     </linearGradient>
+    <style>
+      .cad-trace { stroke-dasharray: 620; animation: cdraw 5.2s ease-in-out infinite; }
+      .cad-ring { transform-box: fill-box; transform-origin: center; animation: cping 2.4s ease-out infinite; }
+      @keyframes cdraw { 0% { stroke-dashoffset: 620; } 45%, 88% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -620; } }
+      @keyframes cping { 0% { transform: scale(1); opacity: 0.85; } 100% { transform: scale(2.8); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cad-trace, .cad-ring { animation: none !important; } }
+    </style>
   </defs>
 
   <rect x="0.5" y="0.5" width="959" height="229" rx="2" fill="${t.bg}" stroke="${t.rule}" stroke-width="1"/>
@@ -604,7 +627,10 @@ function renderStats(data, streaks, monthly, t) {
   </g>
   <!-- Area & Redline Trace -->
   ${areaPath ? `<path d="${areaPath}" fill="url(#cadence-fill-${t.mode})"/>` : ""}
-  ${linePath ? `<path d="${linePath}" fill="none" stroke="${t.accent}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>` : ""}
+  ${linePath ? `<path d="${linePath}" fill="none" stroke="${t.accent}" stroke-width="1.4" opacity="0.35" stroke-linejoin="round"/>` : ""}
+  ${linePath ? `<path d="${linePath}" fill="none" stroke="${t.accent}" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" class="cad-trace"/>` : ""}
+  <!-- Peak Sonar Ring -->
+  <circle cx="${peakPt.x.toFixed(1)}" cy="${peakPt.y.toFixed(1)}" r="4.2" fill="none" stroke="${t.accent}" stroke-width="1.3" class="cad-ring"/>
   <!-- Data Nodes + Month Labels -->
   ${pts
     .map(

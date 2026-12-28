@@ -1,4 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="FKIP UMRI Redesign">
+  <defs>
+    
+    <style>
+      
+          .gis-ring { transform-box: fill-box; transform-origin: center; animation: gisping 2.8s ease-out infinite; }
+          @keyframes gisping { 0% { transform: scale(0.45); opacity: 0.95; } 100% { transform: scale(1.65); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
   <!-- Sharp Editorial Frame -->
   <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
   <!-- Top Crimson Accent Tick -->
@@ -12,18 +23,19 @@
   <rect x="205" y="10" width="87" height="18" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
   <text x="248.5" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#58554F">HEADLESS BFF</text>
 
-  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <!-- Bespoke Animated Schematic / Editorial Motif Band -->
   <rect x="18" y="36" width="274" height="44" rx="1" fill="#E8E4DC" stroke="#DDD8CE" stroke-width="1"/>
-        <g stroke="#C8C2B7" stroke-width="1">
-          <line x1="68" y1="36" x2="68" y2="80"/>
-          <line x1="118" y1="36" x2="118" y2="80"/>
-          <line x1="168" y1="36" x2="168" y2="80"/>
-          <line x1="218" y1="36" x2="218" y2="80"/>
-          <line x1="18" y1="58" x2="292" y2="58"/>
-        </g>
-        <circle cx="168" cy="58" r="10" fill="none" stroke="#C92632" stroke-width="1.3"/>
-        <circle cx="168" cy="58" r="3" fill="#C92632"/>
-        <text x="282" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#58554F">BFF · GIS</text>
+          <g stroke="#C8C2B7" stroke-width="1">
+            <line x1="68" y1="36" x2="68" y2="80"/>
+            <line x1="118" y1="36" x2="118" y2="80"/>
+            <line x1="168" y1="36" x2="168" y2="80"/>
+            <line x1="218" y1="36" x2="218" y2="80"/>
+            <line x1="18" y1="58" x2="292" y2="58"/>
+          </g>
+          <circle cx="168" cy="58" r="11" fill="none" stroke="#C92632" stroke-width="1.3" class="gis-ring"/>
+          <circle cx="168" cy="58" r="8" fill="none" stroke="#C92632" stroke-width="1" opacity="0.45"/>
+          <circle cx="168" cy="58" r="3" fill="#C92632"/>
+          <text x="282" y="52" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#58554F">BFF · GIS</text>
 
   <!-- Project Title -->
   <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#000000">FKIP UMRI Redesign<tspan fill="#C92632">.</tspan></text>

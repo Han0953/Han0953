@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="PVTE + HIMPTEKA">
+  <defs>
+    <clipPath id="card-clip-03-dark"><rect x="19" y="37" width="272" height="42"/></clipPath>
+    <style>
+      
+          .prt-pulse { animation: prtp 2.6s ease-in-out infinite; }
+          .prt-bar { animation: prtb 3.8s ease-in-out infinite; }
+          @keyframes prtp { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+          @keyframes prtb { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.68); } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
   <!-- Sharp Editorial Frame -->
   <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#0B0B0D" stroke="#32302D" stroke-width="1"/>
   <!-- Top Crimson Accent Tick -->
@@ -12,13 +25,14 @@
   <rect x="199" y="10" width="93" height="18" rx="2" fill="#141417" stroke="#32302D" stroke-width="1"/>
   <text x="245.5" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#B4B0A8">● LIVE PORTAL</text>
 
-  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <!-- Bespoke Animated Schematic / Editorial Motif Band -->
   <rect x="18" y="36" width="274" height="44" rx="1" fill="#141417" stroke="#21201E" stroke-width="1"/>
-        <rect x="30" y="45" width="112" height="26" rx="1" fill="#0B0B0D" stroke="#32302D"/>
-        <rect x="150" y="45" width="130" height="11" rx="1" fill="#0B0B0D" stroke="#FF5562" stroke-width="1.1"/>
-        <rect x="150" y="60" width="84" height="11" rx="1" fill="#0B0B0D" stroke="#32302D"/>
-        <rect x="240" y="60" width="40" height="11" rx="1" fill="#C92632"/>
-        <text x="38" y="61" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" fill="#F3F0E9">PVTE · UMRI</text>
+          <rect x="30" y="45" width="112" height="26" rx="1" fill="#0B0B0D" stroke="#32302D"/>
+          <rect x="150" y="45" width="130" height="11" rx="1" fill="#0B0B0D" stroke="#FF5562" stroke-width="1.1"/>
+          <rect x="150" y="60" width="84" height="11" rx="1" fill="#0B0B0D" stroke="#32302D"/>
+          <rect x="240" y="60" width="40" height="11" rx="1" fill="#C92632" class="prt-pulse"/>
+          <circle cx="131" cy="58" r="2.6" fill="#FF5562" class="prt-pulse"/>
+          <text x="38" y="61" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" fill="#F3F0E9">PVTE · UMRI</text>
 
   <!-- Project Title -->
   <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#F3F0E9">PVTE + HIMPTEKA<tspan fill="#FF5562">.</tspan></text>

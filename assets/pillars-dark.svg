@@ -1,5 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 184" width="960" height="184" role="img" aria-label="Core Engineering Pillars: Electronics, Embedded &amp; IoT, Web &amp; Systems, Research">
+  <defs>
+    <style>
+      .pillar-bar { animation: pscan 12s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+      .pdot-0 { animation: pblink 12s ease-in-out 0s infinite; }
+      .pdot-1 { animation: pblink 12s ease-in-out 3s infinite; }
+      .pdot-2 { animation: pblink 12s ease-in-out 6s infinite; }
+      .pdot-3 { animation: pblink 12s ease-in-out 9s infinite; }
+      @keyframes pscan {
+        0%, 20% { transform: translateX(0px); }
+        25%, 45% { transform: translateX(240px); }
+        50%, 70% { transform: translateX(480px); }
+        75%, 95% { transform: translateX(720px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes pblink {
+        0%, 22% { opacity: 1; }
+        28%, 95% { opacity: 0.35; }
+        100% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pillar-bar, .pdot-0, .pdot-1, .pdot-2, .pdot-3 { animation: none !important; }
+      }
+    </style>
+  </defs>
   <rect width="960" height="184" rx="2" fill="#0B0B0D" stroke="#32302D" stroke-width="1"/>
+  <!-- Active Column Top Redline Scanner -->
+  <rect x="0" y="0" width="240" height="2.5" fill="#C92632" class="pillar-bar"/>
   
     <g transform="translate(0, 0)">
       
@@ -13,13 +39,13 @@
       <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
       <!-- Bullet Items -->
       
-      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562" class="pdot-0"/>
       <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Circuit Design &amp; Wiring</text>
-      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Sensor Integration</text>
-      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Electrical Measurement</text>
-      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Lab Practice &amp; Debug</text>
     </g>
     <g transform="translate(240, 0)">
@@ -34,13 +60,13 @@
       <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
       <!-- Bullet Items -->
       
-      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562" class="pdot-1"/>
       <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">ESP32 · ESP8266 · STM32</text>
-      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Arduino Uno &amp; Nano</text>
-      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">MQTT · Blynk Cloud API</text>
-      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Automation &amp; Telemetry</text>
     </g>
     <g transform="translate(480, 0)">
@@ -55,13 +81,13 @@
       <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
       <!-- Bullet Items -->
       
-      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562" class="pdot-2"/>
       <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">TypeScript · React · Next</text>
-      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Laravel 12 · PHP · MySQL</text>
-      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Supabase · REST APIs</text>
-      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Tailwind CSS · GSAP</text>
     </g>
     <g transform="translate(720, 0)">
@@ -76,13 +102,13 @@
       <line x1="18" y1="68" x2="222" y2="68" stroke="#21201E" stroke-width="1"/>
       <!-- Bullet Items -->
       
-      <rect x="18" y="84" width="4" height="4" fill="#FF5562"/>
+      <rect x="18" y="84" width="4" height="4" fill="#FF5562" class="pdot-3"/>
       <text x="30" y="89.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">Technical Prototyping</text>
-      <rect x="18" y="106" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="106" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="111.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">System Experimentation</text>
-      <rect x="18" y="128" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="128" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="133.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">IoT Telehealth &amp; Control</text>
-      <rect x="18" y="150" width="4" height="4" fill="#77736C"/>
+      <rect x="18" y="150" width="4" height="4" fill="#77736C" class=""/>
       <text x="30" y="155.5" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#DFDCD4">PKM &amp; Documentation</text>
     </g>
 </svg>

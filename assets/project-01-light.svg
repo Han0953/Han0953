@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="Vircuit">
+  <defs>
+    
+    <style>
+      
+          .pcb-flow { stroke-dasharray: 5 6; animation: pcbf 2.2s linear infinite; }
+          .pcb-node { animation: pcbo 2.2s ease-in-out infinite; }
+          @keyframes pcbf { from { stroke-dashoffset: 22; } to { stroke-dashoffset: 0; } }
+          @keyframes pcbo { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
   <!-- Sharp Editorial Frame -->
   <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
   <!-- Top Crimson Accent Tick -->
@@ -12,19 +25,23 @@
   <rect x="174" y="10" width="118" height="18" rx="2" fill="#C92632" stroke="#C92632" stroke-width="1"/>
   <text x="233" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#F3F0E9">★ 3RD FESTRA UNRI</text>
 
-  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <!-- Bespoke Animated Schematic / Editorial Motif Band -->
   <rect x="18" y="36" width="274" height="44" rx="1" fill="#E8E4DC" stroke="#DDD8CE" stroke-width="1"/>
-        <g stroke="#C8C2B7" stroke-width="1.2" fill="none">
-          <path d="M32 58 L76 58 L88 48 L128 48"/>
-          <path d="M180 58 L224 58 L236 68 L276 68"/>
-          <path d="M128 68 L180 68"/>
-        </g>
-        <rect x="128" y="43" width="52" height="30" rx="1" fill="#F3F0E9" stroke="#C92632" stroke-width="1.3"/>
-        <text x="154" y="61" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#C92632">MCU</text>
-        <circle cx="32" cy="58" r="2.8" fill="#C92632"/>
-        <circle cx="276" cy="68" r="2.8" fill="#C92632"/>
-        <circle cx="76" cy="58" r="2" fill="#827C72"/>
-        <circle cx="224" cy="58" r="2" fill="#827C72"/>
+          <g stroke="#C8C2B7" stroke-width="1.2" fill="none">
+            <path d="M32 58 L76 58 L88 48 L128 48"/>
+            <path d="M180 58 L224 58 L236 68 L276 68"/>
+            <path d="M128 68 L180 68"/>
+          </g>
+          <g stroke="#C92632" stroke-width="1.3" fill="none" class="pcb-flow">
+            <path d="M32 58 L76 58 L88 48 L128 48"/>
+            <path d="M180 58 L224 58 L236 68 L276 68"/>
+          </g>
+          <rect x="128" y="43" width="52" height="30" rx="1" fill="#F3F0E9" stroke="#C92632" stroke-width="1.3"/>
+          <text x="154" y="61" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#C92632">MCU</text>
+          <circle cx="32" cy="58" r="2.8" fill="#C92632" class="pcb-node"/>
+          <circle cx="276" cy="68" r="2.8" fill="#C92632" class="pcb-node"/>
+          <circle cx="76" cy="58" r="2" fill="#827C72"/>
+          <circle cx="224" cy="58" r="2" fill="#827C72"/>
 
   <!-- Project Title -->
   <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#000000">Vircuit<tspan fill="#C92632">.</tspan></text>

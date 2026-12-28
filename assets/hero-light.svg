@@ -3,37 +3,83 @@
     <clipPath id="scope-clip-light">
       <rect x="614" y="64" width="304" height="112" rx="1"/>
     </clipPath>
+    <linearGradient id="hero-sweep-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C92632" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F3F0E9" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#C92632" stop-opacity="0"/>
+    </linearGradient>
     <style>
-      .scope-wave { animation: scope-scroll 5.2s linear infinite; }
-      .scope-ghost { animation: scope-scroll 7.6s linear infinite; }
+      .scope-wave { animation: scope-scroll 4.8s linear infinite; }
+      .scope-ghost { animation: scope-scroll 7.2s linear infinite; }
+      .scope-probe { animation: probe-scan 6.4s ease-in-out infinite; }
+      .top-sweep { animation: sweep-x 5.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       .pulse-dot { animation: pulse-op 2.2s ease-in-out infinite; }
-      .signal-travel { animation: travel-x 3.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .pulse-ring { transform-box: fill-box; transform-origin: center; animation: ring-expand 2.2s ease-out infinite; }
+      .period-beat { animation: period-op 3.6s ease-in-out infinite; }
+      .trace-flow { animation: dash-flow 1.8s linear infinite; }
+      .signal-travel { animation: travel-x 3.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .node-1 { animation: node-lit-1 3.6s ease-in-out infinite; }
+      .node-2 { animation: node-lit-2 3.6s ease-in-out infinite; }
+      .node-3 { animation: node-lit-3 3.6s ease-in-out infinite; }
       @keyframes scope-scroll {
         from { transform: translateX(0px); }
         to { transform: translateX(-152px); }
       }
+      @keyframes probe-scan {
+        0%, 100% { transform: translateX(0px); opacity: 0.72; }
+        50% { transform: translateX(240px); opacity: 1; }
+      }
+      @keyframes sweep-x {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(1180px); }
+      }
       @keyframes pulse-op {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.28; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes ring-expand {
+        0% { transform: scale(1); opacity: 0.75; }
+        100% { transform: scale(2.8); opacity: 0; }
+      }
+      @keyframes period-op {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.42; }
+      }
+      @keyframes dash-flow {
+        from { stroke-dashoffset: 20; }
+        to { stroke-dashoffset: 0; }
       }
       @keyframes travel-x {
         0% { transform: translateX(0px); opacity: 0; }
-        12% { opacity: 1; }
-        88% { opacity: 1; }
+        10% { opacity: 1; }
+        90% { opacity: 1; }
         100% { transform: translateX(244px); opacity: 0; }
       }
+      @keyframes node-lit-1 {
+        0%, 100% { stroke: #C92632; }
+        38%, 85% { stroke: #C8C2B7; }
+      }
+      @keyframes node-lit-2 {
+        0%, 28%, 72%, 100% { stroke: #C8C2B7; }
+        45%, 58% { stroke: #C92632; }
+      }
+      @keyframes node-lit-3 {
+        0%, 62%, 100% { stroke: #C8C2B7; }
+        78%, 92% { stroke: #C92632; }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .scope-wave, .scope-ghost, .pulse-dot, .signal-travel { animation: none !important; }
+        .scope-wave, .scope-ghost, .scope-probe, .top-sweep, .pulse-dot, .pulse-ring, .period-beat, .trace-flow, .signal-travel, .node-1, .node-2, .node-3 { animation: none !important; }
       }
     </style>
   </defs>
 
   <!-- Base Canvas & Architectural Hairline Frame -->
   <rect width="960" height="312" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
-  <!-- Top Crimson Accent Strip -->
+  <!-- Top Crimson Accent Strip + Traveling Sheen -->
   <rect x="0" y="0" width="960" height="3" fill="#C92632"/>
+  <rect x="0" y="0" width="180" height="3" fill="url(#hero-sweep-light)" class="top-sweep"/>
 
-  <!-- Subtle Technical Grid Lines in Right Panel Background -->
+  <!-- Right Panel Surface -->
   <rect x="590" y="3" width="369" height="308" fill="#E8E4DC"/>
   <line x1="590" y1="3" x2="590" y2="311" stroke="#C8C2B7" stroke-width="1"/>
 
@@ -52,7 +98,7 @@
   <!-- Main Display Identity (Left) -->
   <g transform="translate(32, 92)">
     <text x="0" y="0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#C92632">HI, IT’S ME</text>
-    <text x="0" y="44" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.6" fill="#000000">Muhammad Rehan<tspan fill="#C92632">.</tspan></text>
+    <text x="0" y="44" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.6" fill="#000000">Muhammad Rehan<tspan fill="#C92632" class="period-beat">.</tspan></text>
 
     <!-- Positioning Line -->
     <text x="0" y="76" font-family="'Manrope', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#262522">Creative Engineering — IoT, Embedded Systems &amp; Full-Stack Web</text>
@@ -76,15 +122,17 @@
 
   <!-- Bottom Coordinate Bar (Left) -->
   <g transform="translate(32, 294)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#827C72">
+    <circle cx="4" cy="-3.5" r="3" fill="none" stroke="#C92632" stroke-width="1" class="pulse-ring"/>
     <circle cx="4" cy="-3.5" r="3" fill="#C92632" class="pulse-dot"/>
-    <text x="14" y="0" fill="#58554F">0.5066° N · 101.4478° E · WIB</text>
+    <text x="15" y="0" fill="#58554F">0.5066° N · 101.4478° E · WIB</text>
     <text x="526" y="0" text-anchor="end" font-weight="600" fill="#000000">mhdrhn<tspan fill="#C92632">.</tspan>vercel.app</text>
   </g>
 
   <!-- Right Panel: Signal Core Oscilloscope -->
   <g transform="translate(614, 30)">
+    <circle cx="5" cy="9" r="3" fill="none" stroke="#C92632" stroke-width="1" class="pulse-ring"/>
     <circle cx="5" cy="9" r="3" fill="#C92632" class="pulse-dot"/>
-    <text x="15" y="13" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#000000">SIGNAL CORE · CH1</text>
+    <text x="16" y="13" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#000000">SIGNAL CORE · CH1</text>
     <text x="304" y="13" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#58554F">SINE · PULSE · PWM</text>
   </g>
 
@@ -99,11 +147,15 @@
     <line x1="766" y1="64" x2="766" y2="176" stroke-dasharray="2 5"/>
     <line x1="842" y1="64" x2="842" y2="176" stroke-dasharray="2 5"/>
   </g>
-  <!-- Animated Dual Traces -->
+  <!-- Animated Dual Traces + Scanning Vertical Probe -->
   <g clip-path="url(#scope-clip-light)">
     <g transform="translate(614, 64)">
       <path d="M0.0 67.3L5.4 63.4L10.9 58.8L16.3 54.0L21.7 49.7L27.1 46.2L32.6 43.8L38.0 42.6L43.4 42.4L48.9 43.0L54.3 44.1L59.7 45.3L65.1 46.4L70.6 47.2L76.0 47.9L81.4 48.8L86.9 50.0L92.3 51.9L97.7 54.7L103.1 58.3L108.6 62.6L114.0 67.2L119.4 71.5L124.9 74.9L130.3 77.0L135.7 77.3L141.1 75.7L146.6 72.4L152.0 67.8L157.4 62.3L162.9 56.8L168.3 51.8L173.7 47.7L179.1 44.8L184.6 43.1L190.0 42.4L195.4 42.4L200.9 42.7L206.3 43.0L211.7 43.1L217.1 43.0L222.6 42.9L228.0 43.3L233.4 44.5L238.9 46.8L244.3 50.3L249.7 55.0L255.1 60.6L260.6 66.5L266.0 71.9L271.4 76.4L276.9 79.1L282.3 79.9L287.7 78.6L293.1 75.4L298.6 70.9L304.0 65.6L309.4 60.3L314.9 55.4L320.3 51.5L325.7 48.7L331.1 46.8L336.6 45.7L342.0 44.9L347.4 44.2L352.9 43.3L358.3 42.1L363.7 40.9L369.1 39.9L374.6 39.7L380.0 40.5L385.4 42.7L390.9 46.4L396.3 51.4L401.7 57.3L407.1 63.4L412.6 69.2L418.0 73.8L423.4 76.7L428.9 77.8L434.3 77.0L439.7 74.6L445.1 71.0L450.6 66.9L456.0 62.7L461.4 59.0L466.9 56.0L472.3 53.7L477.7 52.0L483.1 50.7L488.6 49.4L494.0 47.9L499.4 46.1L504.9 44.0L510.3 42.0L515.7 40.4L521.1 39.6L526.6 39.9L532.0 41.7L537.4 44.9L542.9 49.2L548.3 54.3L553.7 59.7L559.1 64.6L564.6 68.5L570.0 71.2L575.4 72.3L580.9 72.1L586.3 70.6L591.7 68.4L597.1 65.8L602.6 63.2L608.0 60.9" fill="none" stroke="#A69F93" stroke-width="1.2" opacity="0.5" class="scope-ghost"/>
       <path d="M0.0 53.1L5.4 48.3L10.9 44.5L16.3 42.0L21.7 40.7L27.1 40.7L32.6 41.4L38.0 42.7L43.4 44.0L48.9 45.2L54.3 46.1L59.7 47.0L65.1 47.9L70.6 49.4L76.0 51.7L81.4 54.9L86.9 59.2L92.3 64.1L97.7 69.3L103.1 74.2L108.6 78.0L114.0 80.1L119.4 80.2L124.9 78.2L130.3 74.2L135.7 68.7L141.1 62.5L146.6 56.2L152.0 50.5L157.4 46.0L162.9 42.8L168.3 41.0L173.7 40.4L179.1 40.4L184.6 40.8L190.0 41.0L195.4 41.1L200.9 41.0L206.3 40.9L211.7 41.5L217.1 42.9L222.6 45.7L228.0 50.0L233.4 55.6L238.9 62.1L244.3 68.9L249.7 75.2L255.1 80.1L260.6 83.1L266.0 83.7L271.4 81.9L276.9 78.0L282.3 72.6L287.7 66.4L293.1 60.2L298.6 54.7L304.0 50.3L309.4 47.1L314.9 45.0L320.3 43.8L325.7 42.9L331.1 42.0L336.6 40.9L342.0 39.5L347.4 38.1L352.9 37.0L358.3 36.8L363.7 38.0L369.1 40.8L374.6 45.3L380.0 51.4L385.4 58.4L390.9 65.6L396.3 72.3L401.7 77.5L407.1 80.8L412.6 81.8L418.0 80.7L423.4 77.6L428.9 73.3L434.3 68.3L439.7 63.4L445.1 59.1L450.6 55.6L456.0 53.0L461.4 51.1L466.9 49.5L472.3 47.9L477.7 46.1L483.1 43.8L488.6 41.4L494.0 39.0L499.4 37.1L504.9 36.3L510.3 36.9L515.7 39.2L521.1 43.2L526.6 48.6L532.0 54.8L537.4 61.1L542.9 66.9L548.3 71.5L553.7 74.5L559.1 75.7L564.6 75.2L570.0 73.3L575.4 70.6L580.9 67.4L586.3 64.3L591.7 61.7L597.1 59.5L602.6 57.8L608.0 56.3" fill="none" stroke="#C92632" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="scope-wave"/>
+    </g>
+    <g class="scope-probe">
+      <line x1="646" y1="68" x2="646" y2="172" stroke="#C92632" stroke-width="1" stroke-dasharray="2 3" opacity="0.7"/>
+      <circle cx="646" cy="120" r="3.2" fill="#C92632" stroke="#F3F0E9" stroke-width="1.3"/>
     </g>
   </g>
   <!-- Corner Registration Brackets on Oscilloscope -->
@@ -120,26 +172,26 @@
 
     <!-- Connecting Trace -->
     <line x1="30" y1="30" x2="274" y2="30" stroke="#C8C2B7" stroke-width="1.5"/>
-    <line x1="30" y1="30" x2="274" y2="30" stroke="#C92632" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.7"/>
+    <line x1="30" y1="30" x2="274" y2="30" stroke="#C92632" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.75" class="trace-flow"/>
     <!-- Animated Travelling Signal Pulse -->
-    <circle cx="30" cy="30" r="3.5" fill="#C92632" class="signal-travel"/>
+    <circle cx="30" cy="30" r="3.6" fill="#C92632" class="signal-travel"/>
 
     <!-- Node 01: SENSE -->
-    <rect x="0" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
+    <rect x="0" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1.2" class="node-1"/>
     <circle cx="12" cy="30" r="3.5" fill="#C92632"/>
     <text x="22" y="33" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C92632">01</text>
     <text x="12" y="52" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Sense</text>
     <text x="12" y="65" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#58554F">Hardware</text>
 
     <!-- Node 02: COMPUTE -->
-    <rect x="110" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
+    <rect x="110" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1.2" class="node-2"/>
     <circle cx="122" cy="30" r="3.5" fill="#C92632"/>
     <text x="132" y="33" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C92632">02</text>
     <text x="122" y="52" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Compute</text>
     <text x="122" y="65" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#58554F">Logic/IoT</text>
 
     <!-- Node 03: BUILD -->
-    <rect x="220" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C92632" stroke-width="1.2"/>
+    <rect x="220" y="16" width="84" height="58" rx="2" fill="#F3F0E9" stroke="#C92632" stroke-width="1.2" class="node-3"/>
     <circle cx="232" cy="30" r="3.5" fill="#C92632"/>
     <text x="242" y="33" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#C92632">03</text>
     <text x="232" y="52" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12" font-weight="700" fill="#000000">Build</text>

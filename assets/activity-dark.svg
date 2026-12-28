@@ -2,8 +2,10 @@
   <defs>
     <style>
       .sig-pulse { animation: sig-op 2.2s ease-in-out infinite; }
-      @keyframes sig-op { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @media (prefers-reduced-motion: reduce) { .sig-pulse { animation: none !important; } }
+      .sig-ring { transform-box: fill-box; transform-origin: center; animation: sig-exp 2.2s ease-out infinite; }
+      @keyframes sig-op { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+      @keyframes sig-exp { 0% { transform: scale(1); opacity: 0.78; } 100% { transform: scale(2.8); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .sig-pulse, .sig-ring { animation: none !important; } }
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="959" height="69" rx="2" fill="#0B0B0D" stroke="#32302D" stroke-width="1"/>
@@ -12,6 +14,7 @@
   <!-- Left Status Module -->
   <rect x="3.5" y="1" width="166" height="68" fill="#141417"/>
   <line x1="170" y1="0" x2="170" y2="70" stroke="#32302D" stroke-width="1"/>
+  <circle cx="22" cy="26" r="3.8" fill="none" stroke="#FF5562" stroke-width="1.2" class="sig-ring"/>
   <circle cx="22" cy="26" r="3.8" fill="#FF5562" class="sig-pulse"/>
   <text x="34" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#F3F0E9">LATEST SIGNAL</text>
   <text x="22" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#B4B0A8">SYNCED · DEC 28 UTC</text>

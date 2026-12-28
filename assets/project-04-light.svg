@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="MQTT Egg Incubator">
+  <defs>
+    
+    <style>
+      
+          .hys-trace { stroke-dasharray: 280; animation: hyst 4.2s ease-in-out infinite; }
+          .hys-dot { animation: hysd 2.1s ease-in-out infinite; }
+          @keyframes hyst { 0% { stroke-dashoffset: 280; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -280; } }
+          @keyframes hysd { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
   <!-- Sharp Editorial Frame -->
   <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
   <!-- Top Crimson Accent Tick -->
@@ -12,13 +25,14 @@
   <rect x="211" y="10" width="81" height="18" rx="2" fill="#E8E4DC" stroke="#C8C2B7" stroke-width="1"/>
   <text x="251.5" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#58554F">FACULTY LAB</text>
 
-  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <!-- Bespoke Animated Schematic / Editorial Motif Band -->
   <rect x="18" y="36" width="274" height="44" rx="1" fill="#E8E4DC" stroke="#DDD8CE" stroke-width="1"/>
-        <line x1="28" y1="47" x2="282" y2="47" stroke="#C8C2B7" stroke-dasharray="3 3"/>
-        <line x1="28" y1="69" x2="282" y2="69" stroke="#C8C2B7" stroke-dasharray="3 3"/>
-        <path d="M30 68 L72 48 L112 68 L156 48 L198 68 L242 48 L278 60" fill="none" stroke="#C92632" stroke-width="1.7" stroke-linejoin="round"/>
-        <circle cx="156" cy="48" r="2.8" fill="#C92632"/>
-        <text x="282" y="44" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" fill="#827C72">37.8°C</text>
+          <line x1="28" y1="47" x2="282" y2="47" stroke="#C8C2B7" stroke-dasharray="3 3"/>
+          <line x1="28" y1="69" x2="282" y2="69" stroke="#C8C2B7" stroke-dasharray="3 3"/>
+          <path d="M30 68 L72 48 L112 68 L156 48 L198 68 L242 48 L278 60" fill="none" stroke="#C8C2B7" stroke-width="1.2" opacity="0.55"/>
+          <path d="M30 68 L72 48 L112 68 L156 48 L198 68 L242 48 L278 60" fill="none" stroke="#C92632" stroke-width="1.8" stroke-linejoin="round" class="hys-trace"/>
+          <circle cx="156" cy="48" r="2.8" fill="#C92632" class="hys-dot"/>
+          <text x="282" y="44" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" fill="#827C72">37.8°C</text>
 
   <!-- Project Title -->
   <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#000000">MQTT Egg Incubator<tspan fill="#C92632">.</tspan></text>

@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 214" width="310" height="214" role="img" aria-label="AURA POD">
+  <defs>
+    <clipPath id="card-clip-02-light"><rect x="19" y="37" width="272" height="42"/></clipPath>
+    <style>
+      
+          .tel-wave { animation: telw 4.6s linear infinite; }
+          .tel-dot { animation: teld 2s ease-in-out infinite; }
+          @keyframes telw { from { transform: translateX(0px); } to { transform: translateX(-86px); } }
+          @keyframes teld { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
   <!-- Sharp Editorial Frame -->
   <rect x="0.5" y="0.5" width="309" height="213" rx="2" fill="#F3F0E9" stroke="#C8C2B7" stroke-width="1"/>
   <!-- Top Crimson Accent Tick -->
@@ -12,12 +25,16 @@
   <rect x="162" y="10" width="130" height="18" rx="2" fill="#C92632" stroke="#C92632" stroke-width="1"/>
   <text x="227" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="700" letter-spacing="0.4" fill="#F3F0E9">★ 1ST SICHECO UNSRI</text>
 
-  <!-- Bespoke Schematic / Editorial Motif Band -->
+  <!-- Bespoke Animated Schematic / Editorial Motif Band -->
   <rect x="18" y="36" width="274" height="44" rx="1" fill="#E8E4DC" stroke="#DDD8CE" stroke-width="1"/>
-        <line x1="18" y1="58" x2="292" y2="58" stroke="#DDD8CE" stroke-dasharray="2 4"/>
-        <path d="M26.0 61.1L30.0 57.8L34.1 54.7L38.1 52.3L42.1 50.9L46.2 50.6L50.2 51.0L54.2 51.8L58.3 52.6L62.3 53.2L66.3 53.7L70.3 54.5L74.4 55.8L78.4 58.0L82.4 61.0L86.5 64.3L90.5 67.4L94.5 69.5L98.6 70.0L102.6 68.7L106.6 65.8L110.7 61.9L114.7 57.8L118.7 54.3L122.8 51.9L126.8 50.7L130.8 50.4L134.8 50.5L138.9 50.7L142.9 50.8L146.9 50.7L151.0 51.0L155.0 52.0L159.0 54.1L163.1 57.4L167.1 61.4L171.1 65.5L175.2 68.8L179.2 70.6L183.2 70.5L187.3 68.6L191.3 65.4L195.3 61.7L199.3 58.2L203.4 55.5L207.4 53.8L211.4 52.9L215.5 52.4L219.5 51.9L223.5 51.3L227.6 50.6L231.6 50.1L235.6 50.2L239.7 51.5L243.7 53.9L247.7 57.3L251.8 61.0L255.8 64.4L259.8 66.8L263.8 67.8L267.9 67.3L271.9 65.6L275.9 63.3L280.0 60.9L284.0 58.8" fill="none" stroke="#C92632" stroke-width="1.7"/>
-        <circle cx="155" cy="51" r="3" fill="#C92632"/>
-        <text x="282" y="49" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#827C72">CO₂ / O₂</text>
+          <line x1="18" y1="58" x2="292" y2="58" stroke="#DDD8CE" stroke-dasharray="2 4"/>
+          <g clip-path="url(#card-clip-02-light)">
+            <g transform="translate(18, 0)">
+              <path d="M0.0 61.1L4.6 57.3L9.2 54.0L13.8 51.7L18.4 50.9L23.0 51.2L27.6 52.0L32.3 52.9L36.9 53.6L41.5 54.2L46.1 55.2L50.7 57.1L55.3 59.9L59.9 63.3L64.5 66.5L69.1 68.5L73.7 68.6L78.3 66.6L82.9 63.0L87.5 58.8L92.1 55.1L96.8 52.6L101.4 51.4L106.0 51.2L110.6 51.4L115.2 51.5L119.8 51.4L124.4 51.5L129.0 52.5L133.6 54.8L138.2 58.4L142.8 62.8L147.4 67.0L152.0 69.7L156.6 70.2L161.3 68.3L165.9 64.8L170.5 60.7L175.1 56.9L179.7 54.3L184.3 52.9L188.9 52.2L193.5 51.5L198.1 50.6L202.7 49.6L207.3 49.1L211.9 49.8L216.5 52.3L221.1 56.5L225.8 61.6L230.4 66.4L235.0 69.6L239.6 70.5L244.2 69.0L248.8 66.0L253.4 62.3L258.0 59.1L262.6 56.8L267.2 55.3L271.8 54.1L276.4 52.6L281.0 50.7L285.6 48.7L290.3 47.5L294.9 47.9L299.5 50.3L304.1 54.6L308.7 59.9L313.3 64.8L317.9 68.2L322.5 69.4L327.1 68.5L331.7 66.2L336.3 63.5L340.9 61.1L345.5 59.4L350.1 58.0L354.8 56.5L359.4 54.4L364.0 51.7L368.6 49.0L373.2 47.2L377.8 47.2L382.4 49.3L387.0 53.2L391.6 58.1L396.2 62.6L400.8 65.8L405.4 67.1L410.0 66.8L414.6 65.4L419.3 63.8L423.9 62.4L428.5 61.4L433.1 60.3L437.7 58.7L442.3 56.3L446.9 53.3L451.5 50.2L456.1 48.2L460.7 47.8L465.3 49.4L469.9 52.6L474.5 56.6L479.1 60.4L483.8 63.1L488.4 64.4L493.0 64.5L497.6 64.0L502.2 63.3L506.8 62.9L511.4 62.5L516.0 61.8" fill="none" stroke="#C92632" stroke-width="1.7" class="tel-wave"/>
+            </g>
+          </g>
+          <circle cx="155" cy="58" r="2.8" fill="#C92632" class="tel-dot"/>
+          <text x="282" y="49" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" fill="#827C72">CO₂ / O₂</text>
 
   <!-- Project Title -->
   <text x="18" y="108" font-family="'Syne', 'Space Grotesk', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#000000">AURA POD<tspan fill="#C92632">.</tspan></text>
