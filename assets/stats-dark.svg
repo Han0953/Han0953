@@ -48,13 +48,13 @@
   <g transform="translate(24, 164)">
     <text x="0" y="0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#77736C">PRIMARY LANGUAGES (PUBLIC REPOS)</text>
     <g transform="translate(0, 10)">
-      <rect x="0.0" y="0" width="303.5" height="8" rx="1" fill="#FF5562"/><rect x="305.0" y="0" width="27.4" height="8" rx="1" fill="#F3F0E9"/><rect x="333.9" y="0" width="13.1" height="8" rx="1" fill="#9A958D"/><rect x="348.5" y="0" width="12.6" height="8" rx="1" fill="#C92632"/><rect x="362.6" y="0" width="27.9" height="8" rx="1" fill="#5D5953"/>
+      <rect x="0.0" y="0" width="302.0" height="8" rx="1" fill="#FF5562"/><rect x="303.5" y="0" width="27.2" height="8" rx="1" fill="#F3F0E9"/><rect x="332.2" y="0" width="14.4" height="8" rx="1" fill="#9A958D"/><rect x="348.1" y="0" width="13.1" height="8" rx="1" fill="#C92632"/><rect x="362.7" y="0" width="27.8" height="8" rx="1" fill="#5D5953"/>
     </g>
     <g transform="translate(0, 35)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5">
-      <rect x="0.0" y="-7" width="6" height="6" fill="#FF5562"/><text x="10.0" y="-1" fill="#DFDCD4">TypeScript <tspan fill="#B4B0A8">78%</tspan></text>
+      <rect x="0.0" y="-7" width="6" height="6" fill="#FF5562"/><text x="10.0" y="-1" fill="#DFDCD4">TypeScript <tspan fill="#B4B0A8">77%</tspan></text>
       <rect x="106.6" y="-7" width="6" height="6" fill="#F3F0E9"/><text x="116.6" y="-1" fill="#DFDCD4">Dart <tspan fill="#B4B0A8">7%</tspan></text>
-      <rect x="171.9" y="-7" width="6" height="6" fill="#9A958D"/><text x="181.9" y="-1" fill="#DFDCD4">CSS <tspan fill="#B4B0A8">4%</tspan></text>
-      <rect x="231.3" y="-7" width="6" height="6" fill="#C92632"/><text x="241.3" y="-1" fill="#DFDCD4">JavaScript <tspan fill="#B4B0A8">4%</tspan></text>
+      <rect x="171.9" y="-7" width="6" height="6" fill="#9A958D"/><text x="181.9" y="-1" fill="#DFDCD4">JavaScript <tspan fill="#B4B0A8">4%</tspan></text>
+      <rect x="272.6" y="-7" width="6" height="6" fill="#C92632"/><text x="282.6" y="-1" fill="#DFDCD4">CSS <tspan fill="#B4B0A8">4%</tspan></text>
     </g>
   </g>
 
