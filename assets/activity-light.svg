@@ -17,7 +17,7 @@
   <circle cx="22" cy="26" r="3.8" fill="none" stroke="#C92632" stroke-width="1.2" class="sig-ring"/>
   <circle cx="22" cy="26" r="3.8" fill="#C92632" class="sig-pulse"/>
   <text x="34" y="30" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#000000">LATEST SIGNAL</text>
-  <text x="22" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#58554F">SYNCED · DEC 29 UTC</text>
+  <text x="22" y="49" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#58554F">SYNCED · DEC 30 UTC</text>
 
   <!-- Commit Details -->
   <text x="190" y="29" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#C92632">esp32-line-follower</text>
