@@ -26,5 +26,5 @@
 
   <!-- Right Timestamp Badge -->
   <rect x="852" y="21" width="88" height="28" rx="2" fill="#141417" stroke="#32302D" stroke-width="1"/>
-  <text x="896" y="39" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F3F0E9">12d ago</text>
+  <text x="896" y="39" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F3F0E9">13d ago</text>
 </svg>
